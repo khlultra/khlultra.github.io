@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>康恒力 · 嵌入式硬件工程师 · 作品集</title>
+<meta name="description" content="康恒力，中国科学技术大学电子信息硕士在读，嵌入式硬件工程师。TC264 四层主驱一体板、自研舵机伺服驱动板、MPU6050 可穿戴跌倒报警装置、人形机器人关节模组与驱动板逆向。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="康恒力">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="康恒力 · 嵌入式硬件工程师 · 作品集">
+<meta property="og:description" content="从原理图、四层 PCB 到手工焊接与固件闭环，独立把想法做成能跑的板子。">
+<meta property="og:image" content="assets/img/portrait-web.jpg">
+<meta name="theme-color" content="#fbfbf9">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-cn">康恒力</span>
+      <span class="brand-en">KANG HENGLI</span>
+    </a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#work">作品</a>
+      <a href="#skills">技能</a>
+      <a href="#edu">教育</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="assets/docs/resume.pdf" target="_blank" rel="noopener">简历 PDF</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ 首屏 ============ -->
+  <section id="top" class="hero wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>嵌入式硬件工程师 · 中国科学技术大学 电子信息（硕士在读）</p>
+        <h1>康恒力</h1>
+        <p class="lede">从原理图、四层 PCB，到手工焊接与固件调试——<br class="br-wide">我独立把想法做成能跑的板子。</p>
+        <p class="hero-note">本科电子信息工程起步，做过智能车 TC264 主驱一体板（4 层 / 160 器件）、可穿戴跌倒报警装置；现在在元深视界做人形机器人关节模组与自研舵机伺服驱动板。习惯用数据手册解决问题，也习惯把板子焊到能开机为止。</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#work">看 4 个作品</a>
+          <a class="btn btn-ghost" href="assets/docs/resume.pdf" target="_blank" rel="noopener">下载简历 PDF</a>
+        </div>
+        <ul class="chips" aria-label="常用工具">
+          <li>Altium Designer</li>
+          <li>立创 EDA</li>
+          <li>STM32 固件</li>
+          <li>QFP / QFN 手工焊接</li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="assets/img/portrait-web.jpg" alt="康恒力证件照" width="720" height="960" loading="eager">
+        <figcaption>合肥 · 2004 年生 · 求职中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ 概览数据 ============ -->
+  <section class="facts" aria-label="关键数据">
+    <div class="wrap facts-grid">
+      <div class="fact">
+        <span class="fact-num">4</span>
+        <span class="fact-label">个完整项目</span>
+        <span class="fact-sub">硬件 + 固件双线</span>
+      </div>
+      <div class="fact">
+        <span class="fact-num">4<span class="fact-unit">层</span></span>
+        <span class="fact-label">PCB 叠层设计</span>
+        <span class="fact-sub">Top / 地平面 / 功率平面 / Bottom</span>
+      </div>
+      <div class="fact">
+        <span class="fact-num">160<span class="fact-unit">器件</span></span>
+        <span class="fact-label">单板规模</span>
+        <span class="fact-sub">147 网络 · 657 焊盘</span>
+      </div>
+      <div class="fact">
+        <span class="fact-num">99<span class="fact-unit">%</span></span>
+        <span class="fact-label">跌倒识别准确率</span>
+        <span class="fact-sub">前后与侧向跌倒实测</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 作品 ============ -->
+  <section id="work" class="section wrap">
+    <header class="section-head">
+      <h2><span class="sec-idx">01</span>作品</h2>
+      <p class="sec-desc">四段从需求走到实物的经历：主板设计与打样、自研伺服驱动板、传感器产品、机器人关节模组的选型与逆向。每段都写清我负责什么、怎么做的、结果是什么。</p>
+    </header>
+
+    <!-- 作品 1 -->
+    <article class="project" id="p1">
+      <div class="p-side">
+        <span class="p-num">01</span>
+        <dl class="p-meta">
+          <div><dt>时间</dt><dd>2023.03 – 2023.07</dd></div>
+          <div><dt>角色</dt><dd>硬件负责人（独立完成）</dd></div>
+          <div><dt>工具</dt><dd>Altium Designer · 立创 EDA</dd></div>
+          <div><dt>规模</dt><dd>4 层 · 100×75 mm · 160 器件</dd></div>
+        </dl>
+      </div>
+      <div class="p-body">
+        <h3>TC264 主驱一体板<span class="p-tag">智能车竞赛 · 省三等奖</span></h3>
+        <p class="p-sum">为智能车独轮车组做的主控 + 驱动一体板：一块 100×75 mm 的四层板，把双电机驱动、完整电源树、摄像头接口与人机交互全部收在板上，四角留 Ø3.2 mm 安装孔直接上车。</p>
+        <ul class="p-list">
+          <li><b>电源树</b>：双 XT60 电池支路经 HY19P03D PMOS 做反接保护并入 VCCBAT，两路 SCT2450 同步降压分别供舵机与 5V，再由 RT9013-33 分出数字域 3V3 与摄像头 VCCCAM，各域独立去耦。</li>
+          <li><b>电机驱动</b>：双 DRV8701ERGER 配 8× TPH1R403NL（40 V / 100 A）H 桥，SN74HC125 做 PWM/DIR → EN/PH 的电平与三态缓冲。</li>
+          <li><b>大电流与地</b>：VCCBAT 与 MOTOR_A/B 按 80–100 mil 走线并铺铜，内层 1 整层地平面、内层 2 功率平面，功率地与信号地单点汇合于大电容地。</li>
+          <li><b>可靠性</b>：0.1 µF 去耦贴到芯片电源脚（≤100 mil）；门极回路 &lt;300 mil 且不与相线并行；摄像头 8 位并行总线避开地平面分割。</li>
+          <li><b>制造约束</b>：安全间距 0.15 mm、过孔 Ø0.3/0.6 mm、铜到板边 0.3 mm；打板后独立完成全部元器件焊接（含 QFP、QFN）。</li>
+        </ul>
+        <p class="p-result"><b>结果</b>：原理图与 PCB 逐位号一致（160/160），147 网络 / 657 焊盘全部回读校验；成品装车调试，获第十八届全国大学生智能车竞赛省三等奖。</p>
+        <div class="p-media p-media-2">
+          <figure>
+            <a class="zoom" href="assets/img/tc264-place.png"><img src="assets/img/tc264-place.png" alt="TC264 主驱一体板布局图" width="2000" height="1540"></a>
+            <figcaption>布局：主控核心板居中（52×45 mm），功率区与接口沿板边分区</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="assets/img/tc264-route.png"><img src="assets/img/tc264-route.png" alt="TC264 主驱一体板走线图" width="1800" height="1390"></a>
+            <figcaption>走线：VCCBAT / 相线加宽后的功率路径与信号区</figcaption>
+          </figure>
+        </div>
+        <ul class="tags">
+          <li>四层板</li><li>DRV8701</li><li>SCT2450</li><li>TPH1R403NL</li><li>大电流布局</li><li>手工焊接</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 作品 2 -->
+    <article class="project" id="p2">
+      <div class="p-side">
+        <span class="p-num">02</span>
+        <dl class="p-meta">
+          <div><dt>时间</dt><dd>2026 · 进行中</dd></div>
+          <div><dt>角色</dt><dd>硬件设计</dd></div>
+          <div><dt>工具</dt><dd>立创 EDA（EasyEDA Pro）</dd></div>
+          <div><dt>对象</dt><dd>总线舵机伺服板</dd></div>
+        </dl>
+      </div>
+      <div class="p-body">
+        <h3>自研舵机伺服驱动板<span class="p-tag">元深视界</span></h3>
+        <p class="p-sum">拆解众灵 ZP80S 舵机后确定自研方案：把伺服板拆成 MCU 最小系统、三相电机驱动、电位器位置反馈三块电路，通信对齐单总线 UART，并与机械部门协同确定板框尺寸。</p>
+        <ul class="p-list">
+          <li><b>方案拆分</b>：MCU（STM32G431CBT6）+ 三相驱动（AT8236，并行评估 CH32V203 方案）+ 电位器位置反馈，三块电路分区布局，避免功率与信号互相干扰。</li>
+          <li><b>电源</b>：TPS62160 同步降压出 3V3（2.2 µH 电感、500 k/100 k 反馈分压、22 µF 输出电容），输入输出电容按数据手册要求贴近芯片。</li>
+          <li><b>时钟与调试</b>：8 MHz 无源晶振 + 双 10 pF 负载电容；SWD 引出、复位 RC + 按键、电源与 VDDA 单独去耦。</li>
+          <li><b>跨部门协同</b>：先与机械部门确认舵机外形与板框尺寸再定版，BOM 与打板走立创 EDA 流程，控制成本与交期。</li>
+        </ul>
+        <p class="p-result"><b>进度</b>：已完成 MCU 最小系统与 DCDC 两部分原理图，驱动电路与 PCB 布局在研；功能范围对齐 ZP80S 已有能力，不额外堆功能。</p>
+        <div class="p-media p-media-2">
+          <figure>
+            <a class="zoom" href="assets/img/servo-mcu.png"><img src="assets/img/servo-mcu.png" alt="STM32G431CBT6 最小系统原理图" width="1228" height="630"></a>
+            <figcaption>STM32G431CBT6 最小系统：晶振、复位、SWD 与 VDDA/VSSA 去耦</figcaption>
+          </figure>
+          <figure>
+            <a class="zoom" href="assets/img/servo-dcdc.png"><img src="assets/img/servo-dcdc.png" alt="TPS62160 降压电路原理图" width="1453" height="817"></a>
+            <figcaption>TPS62160 同步降压：2.2 µH + 500 k/100 k 反馈网络输出 3V3</figcaption>
+          </figure>
+        </div>
+        <ul class="tags">
+          <li>STM32G431</li><li>TPS62160</li><li>AT8236</li><li>MT6701</li><li>单总线 UART</li><li>伺服闭环</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 作品 3 -->
+    <article class="project" id="p3">
+      <div class="p-side">
+        <span class="p-num">03</span>
+        <dl class="p-meta">
+          <div><dt>时间</dt><dd>2026.01 – 2026.03</dd></div>
+          <div><dt>角色</dt><dd>独立完成（硬件 + 固件）</dd></div>
+          <div><dt>主控</dt><dd>STM32F103C8T6</dd></div>
+          <div><dt>传感/通信</dt><dd>MPU6050 · A7680C 4G</dd></div>
+        </dl>
+      </div>
+      <div class="p-body">
+        <h3>可穿戴人体姿态检测与跌倒报警装置<span class="p-tag">本科阶段项目</span></h3>
+        <p class="p-sum">一个能戴在身上的跌倒检测节点：STM32F103C8T6 实时采集 MPU6050 六轴数据，识别跌倒后通过 A7680C 4G 模组直接发短信给家属——把传统报警设备的通信距离限制彻底去掉。</p>
+        <ul class="p-list">
+          <li><b>判据设计</b>：不只看单个阈值，而是把角度变化率与加速度特征一起作为多维角度突变判据，显著降低弯腰、坐下这类动作造成的误报。</li>
+          <li><b>远程告警</b>：A7680C 4G 模组以短信方式告警，不需要网关、路由器或手机 App，老人独居场景可直接落地。</li>
+          <li><b>软硬闭环</b>：硬件方案 → 电路与 PCB → 焊接 → Keil 固件，采集、判定、上报全链路由我一人打通。</li>
+        </ul>
+        <p class="p-result"><b>结果</b>：前后及侧向跌倒识别准确率 99%，误报率明显下降；佩戴式外壳轻便，满足独居老人安全监护需求。</p>
+        <div class="p-media p-media-diagram">
+          <figure class="diagram">
+            <svg viewBox="0 0 760 190" role="img" aria-label="系统框图：MPU6050 采集六轴数据送入 STM32F103C8T6，判定跌倒后经 A7680C 4G 模组以短信方式通知家属手机">
+              <defs>
+                <marker id="arw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0 0 L8 4 L0 8 z" fill="currentColor"></path>
+                </marker>
+              </defs>
+              <g class="dg">
+                <rect x="8" y="52" width="132" height="80" rx="3"></rect>
+                <text x="74" y="84">MPU6050</text>
+                <text x="74" y="106" class="dg-sub">六轴加速度 / 陀螺</text>
+
+                <rect x="178" y="30" width="150" height="124" rx="3" class="dg-core"></rect>
+                <text x="253" y="82" class="dg-strong">STM32F103</text>
+                <text x="253" y="104" class="dg-sub">C8T6</text>
+
+                <rect x="366" y="52" width="140" height="80" rx="3"></rect>
+                <text x="436" y="84">A7680C</text>
+                <text x="436" y="106" class="dg-sub">4G 模组</text>
+
+                <rect x="544" y="52" width="120" height="80" rx="3"></rect>
+                <text x="604" y="84">短信告警</text>
+                <text x="604" y="106" class="dg-sub">家属手机</text>
+
+                <path d="M140 92 H170" class="dg-line"></path>
+                <path d="M328 92 H358" class="dg-line"></path>
+                <path d="M506 92 H536" class="dg-line"></path>
+              </g>
+            </svg>
+            <figcaption>系统构成：六轴采集 → 跌倒判定 → 4G 短信上报</figcaption>
+          </figure>
+        </div>
+        <ul class="tags">
+          <li>STM32F103</li><li>MPU6050</li><li>A7680C</li><li>4G 短信</li><li>Keil</li><li>姿态解算</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 作品 4 -->
+    <article class="project" id="p4">
+      <div class="p-side">
+        <span class="p-num">04</span>
+        <dl class="p-meta">
+          <div><dt>时间</dt><dd>2026 · 进行中</dd></div>
+          <div><dt>角色</dt><dd>方案调研 / 供应链 / 逆向</dd></div>
+          <div><dt>对象</dt><dd>人形机器人关节模组</dd></div>
+          <div><dt>产出</dt><dd>选型结论 · 合同 · 自研方案</dd></div>
+        </dl>
+      </div>
+      <div class="p-body">
+        <h3>人形机器人关节模组选型与驱动板逆向<span class="p-tag">元深视界</span></h3>
+        <p class="p-sum">人形机器人关节模组落地阶段的两条线：一条是驱动板逆向（抄板）的成本与交期评估，一条是关节模组与自研伺服板的方案确定。做的是"没有标准答案时怎么把方案定下来"。</p>
+        <ul class="p-list">
+          <li><b>逆向成本评估</b>：对比 6 家抄板商报价——不开盖约 2000 元交付 PCB / 原理图 / BOM，开盖 400 元每颗芯片、部分商家承诺失败退 200 元；按 7–10 个工作日交期叠加寄样时间倒排，最终定商家、拟合同并寄出样板。</li>
+          <li><b>选型核对</b>：按模组参数表核对 YFZ14 / YF25 / YF08 的额定电压 24 V、额定电流 2 A、整机 0.7 kg、18 位绝对值编码器、CAN/RS485 通信，锁定减速比 100 的构型。</li>
+          <li><b>自研伺服板方案</b>：MCU（CH32V203 / STM32G431）+ 电机驱动（AT8236）+ 编码器（MT6701）构成驱动板；逆向拿到原理图与 BOM 后，再反推未知芯片型号，省下开盖费用。</li>
+        </ul>
+        <p class="p-result"><b>结果</b>：逆向合同签订、样板寄出；关节模组与自研伺服板方案确定并进入原理图设计阶段。</p>
+        <div class="p-media p-media-1">
+          <figure>
+            <a class="zoom" href="assets/img/joint-yfz14.png"><img src="assets/img/joint-yfz14.png" alt="YFZ14 关节模组关键参数表" width="1394" height="823"></a>
+            <figcaption>YFZ14 关节模组参数表（红框为本次选型确认项：减速比 100、CAN/RS485）</figcaption>
+          </figure>
+        </div>
+        <ul class="tags">
+          <li>选型对比</li><li>供应链</li><li>逆向工程</li><li>BOM</li><li>CAN / RS485</li><li>成本控制</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ 技能 ============ -->
+  <section id="skills" class="section wrap">
+    <header class="section-head">
+      <h2><span class="sec-idx">02</span>技能</h2>
+      <p class="sec-desc">按"能独立干到哪一步"排列，而不是按软件名排列。</p>
+    </header>
+    <div class="skill-grid">
+      <div class="skill">
+        <h4>硬件设计</h4>
+        <ul>
+          <li>Altium Designer、立创 EDA（EasyEDA Pro）</li>
+          <li>四层板叠层与地 / 功率平面分割</li>
+          <li>大电流与功率回路布局、门极回路控制</li>
+          <li>设计规则（DRC）、封装库自建</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>元器件与选型</h4>
+        <ul>
+          <li>看数据手册快速上手陌生芯片与传感器</li>
+          <li>电源：SCT2450、TPS62160、RT9013</li>
+          <li>驱动：DRV8701、AT8236、TPH1R403NL</li>
+          <li>传感：MPU6050、MT6701、电位器</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>制造与调试</h4>
+        <ul>
+          <li>打样与 SMT、BOM 整理</li>
+          <li>手工焊接 QFP / QFN / 0603</li>
+          <li>示波器、万用表、直流电源排障</li>
+          <li>上电时序、线束与连接器选型</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>固件与协议</h4>
+        <ul>
+          <li>Keil MDK、STM32 HAL 与寄存器开发</li>
+          <li>UART / CAN / 4G 模组 AT 指令</li>
+          <li>闭环控制与 PID 调参</li>
+          <li>串口协议对齐与逆向分析</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>文档与协作</h4>
+        <ul>
+          <li>设计规范与设计复盘（含逐位号校验）</li>
+          <li>测试记录、版本与交接文档</li>
+          <li>与机械、供应链部门对接需求</li>
+        </ul>
+      </div>
+      <div class="skill">
+        <h4>证书</h4>
+        <ul>
+          <li>大学英语四级（CET-4）</li>
+          <li>国际人才英语考试（国才初级）良好</li>
+          <li>普通话二级乙等</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 教育 ============ -->
+  <section id="edu" class="section wrap">
+    <header class="section-head">
+      <h2><span class="sec-idx">03</span>教育与经历</h2>
+    </header>
+    <ol class="timeline">
+      <li>
+        <div class="t-when">2026.09 – 至今</div>
+        <div class="t-what">
+          <h3>中国科学技术大学 · 电子信息（专业硕士）</h3>
+          <p>在读；课程之外持续做硬件项目，目前重心在机器人关节与伺服驱动。</p>
+        </div>
+      </li>
+      <li>
+        <div class="t-when">2026 – 至今</div>
+        <div class="t-what">
+          <h3>合肥元深视界科技有限公司 · 硬件设计</h3>
+          <p>人形机器人关节模组选型与驱动板逆向、自研舵机伺服驱动板（原理图 → 布局）。</p>
+        </div>
+      </li>
+      <li>
+        <div class="t-when">2022.09 – 2026.06</div>
+        <div class="t-what">
+          <h3>安徽师范大学 · 电子信息工程（本科）</h3>
+          <p>智能车竞赛硬件负责人；完成 MPU6050 可穿戴跌倒报警装置等完整项目。</p>
+        </div>
+      </li>
+      <li>
+        <div class="t-when">2023</div>
+        <div class="t-what">
+          <h3>第十八届全国大学生智能车竞赛 · 省三等奖（独轮车组）</h3>
+          <p>负责硬件：元器件封装、主板与电机驱动板绘制、打板、全部元器件焊接。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ 联系 ============ -->
+  <section id="contact" class="section wrap contact">
+    <header class="section-head">
+      <h2><span class="sec-idx">04</span>联系</h2>
+      <p class="sec-desc">随时可以聊项目细节、原理图，或者某颗芯片为什么这么选。</p>
+    </header>
+    <div class="contact-grid">
+      <div class="contact-main">
+        <a class="mail" href="mailto:1940452475@qq.com">1940452475@qq.com</a>
+        <p class="tel">邮件通常当天回复 · 也可以直接加简历上的微信</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="assets/docs/resume.pdf" target="_blank" rel="noopener">打开简历 PDF</a>
+          <a class="btn btn-ghost" href="mailto:1940452475@qq.com?subject=%E7%9C%8B%E4%BA%86%E4%BD%A0%E7%9A%84%E4%BD%9C%E5%93%81%E9%9B%86">发邮件约面试</a>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><span>所在地</span>安徽 · 合肥</li>
+        <li><span>学历</span>中国科学技术大学 · 电子信息 · 硕士在读</li>
+        <li><span>方向</span>嵌入式硬件工程师（硬件 + 固件）</li>
+        <li><span>到岗</span>可实习，可接受异地</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>康恒力 · 作品集</span>
+    <span>更新于 2026.12 · 本页不收录进搜索引擎</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" type="button" aria-label="关闭">×</button>
+  <img alt="">
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
